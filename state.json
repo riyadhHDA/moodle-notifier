@@ -711,6 +711,15 @@
      "timemodified": 0,
      "url": "https://moodle.unistra.fr/mod/url/view.php?id=1033265"
     },
+    "1039973": {
+     "files": [],
+     "fingerprint": "b3b74864d2f3ec4b5f5efa7efbf19905ad93ed76",
+     "modname": "choice",
+     "name": "Cours en présentiel ou visio ?",
+     "section": "Cours du 26/11 La Danse Macabre",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/choice/view.php?id=1039973"
+    },
     "932414": {
      "files": [],
      "fingerprint": "acb72cd63471544d5b98e0d5ab12f4d50a5c42ec",
