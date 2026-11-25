@@ -474,6 +474,21 @@
      "timemodified": 0,
      "url": ""
     },
+    "1040332": {
+     "files": [
+      {
+       "filename": "SH30EM20 CM 11_compressed.pdf",
+       "filesize": 6426296,
+       "timemodified": 1795607651
+      }
+     ],
+     "fingerprint": "4fde13f01d63e018363319d34b8a97e75879c963",
+     "modname": "resource",
+     "name": "CM 11 PPT",
+     "section": "Supports de cours",
+     "timemodified": 1795607651,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1040332"
+    },
     "912920": {
      "files": [],
      "fingerprint": "1d473c2227eb4a2029573742aa6e46d89fdea5f4",
