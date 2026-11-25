@@ -894,6 +894,21 @@
      "timemodified": 1795179309,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1034761"
     },
+    "1040310": {
+     "files": [
+      {
+       "filename": "CM10 (diaporama).pdf",
+       "filesize": 8319316,
+       "timemodified": 1795606230
+      }
+     ],
+     "fingerprint": "30f4e56dc2cee74d24069662e0cd945b9adf9025",
+     "modname": "resource",
+     "name": "CM10 (diaporama)",
+     "section": "CM10 : Le XVe siècle : « international » et « primitif »",
+     "timemodified": 1795606230,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1040310"
+    },
     "933382": {
      "files": [],
      "fingerprint": "fcf5aa7fb0a11a3a5118f5149f16b253ec0e376a",
