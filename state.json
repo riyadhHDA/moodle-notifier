@@ -735,6 +735,24 @@
      "timemodified": 0,
      "url": "https://moodle.unistra.fr/mod/bigbluebuttonbn/view.php?id=1041238"
     },
+    "1041628": {
+     "files": [],
+     "fingerprint": "f8a4b411890ba02219985959a98a5f0bb1830ef1",
+     "modname": "url",
+     "name": "Podcast Danse Macabre de Strasbourg",
+     "section": "Cours du 26/11 La Danse Macabre",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/url/view.php?id=1041628"
+    },
+    "1041629": {
+     "files": [],
+     "fingerprint": "9d79ef46c550dde0d10374c856db061e3e25a152",
+     "modname": "url",
+     "name": "Article de L. Meyer sur la Danse Macabre de Strasbourg",
+     "section": "Cours du 26/11 La Danse Macabre",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/url/view.php?id=1041629"
+    },
     "932414": {
      "files": [],
      "fingerprint": "acb72cd63471544d5b98e0d5ab12f4d50a5c42ec",
