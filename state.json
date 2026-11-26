@@ -951,6 +951,21 @@
      "timemodified": 1795606230,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1040310"
     },
+    "1041912": {
+     "files": [
+      {
+       "filename": "CM11 (diaporama).pdf",
+       "filesize": 9572695,
+       "timemodified": 1795705850
+      }
+     ],
+     "fingerprint": "d5dcad12c967182fe05010a02b260ccd3bffc75a",
+     "modname": "resource",
+     "name": "CM11 (diaporama)",
+     "section": "CM11 : La Réforme protestante et les arts figurés",
+     "timemodified": 1795705850,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1041912"
+    },
     "933382": {
      "files": [],
      "fingerprint": "fcf5aa7fb0a11a3a5118f5149f16b253ec0e376a",
