@@ -771,6 +771,21 @@
      "timemodified": 0,
      "url": "https://moodle.unistra.fr/mod/url/view.php?id=1041644"
     },
+    "1041917": {
+     "files": [
+      {
+       "filename": "Cours L3 Danse Macabre _compressed-2.pdf",
+       "filesize": 8551127,
+       "timemodified": 1795706046
+      }
+     ],
+     "fingerprint": "3cef4aa394b7950be2c88a9aa8ba3128bdcd54ea",
+     "modname": "resource",
+     "name": "Images du cours sur la Danse macabre",
+     "section": "Cours du 26/11 La Danse Macabre",
+     "timemodified": 1795706046,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1041917"
+    },
     "932414": {
      "files": [],
      "fingerprint": "acb72cd63471544d5b98e0d5ab12f4d50a5c42ec",
