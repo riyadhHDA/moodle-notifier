@@ -996,6 +996,15 @@
      "timemodified": 1795705850,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1041912"
     },
+    "1046338": {
+     "files": [],
+     "fingerprint": "3de77d93fb36882d4b72054993c633e1224b46c0",
+     "modname": "choice",
+     "name": "Visite de l'exposition - choix du groupe",
+     "section": "Généralités",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/choice/view.php?id=1046338"
+    },
     "933382": {
      "files": [],
      "fingerprint": "fcf5aa7fb0a11a3a5118f5149f16b253ec0e376a",
