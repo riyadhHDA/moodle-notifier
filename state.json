@@ -1707,6 +1707,21 @@
      "timemodified": 1794321813,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1021081"
     },
+    "1047268": {
+     "files": [
+      {
+       "filename": "Corrigé_Examen_2026.pdf",
+       "filesize": 246705,
+       "timemodified": 1796135516
+      }
+     ],
+     "fingerprint": "26b2f6834fff98c9d00306de24be0e5cccab3f01",
+     "modname": "resource",
+     "name": "Corrigé Examen 2026",
+     "section": "Conseils pour l'examen",
+     "timemodified": 1796135516,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1047268"
+    },
     "241724": {
      "files": [],
      "fingerprint": "4d3c0bf24c252eece7b09e19af28539df762f87f",
