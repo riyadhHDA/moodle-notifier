@@ -1152,6 +1152,51 @@
      "timemodified": 1793873425,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1015338"
     },
+    "1048446": {
+     "files": [
+      {
+       "filename": "CM SCULPTURE 9 diapo.pdf",
+       "filesize": 2545578,
+       "timemodified": 1796213021
+      }
+     ],
+     "fingerprint": "9f95c1aceab348c1bc7fe830f5e195af4d20f5ef",
+     "modname": "resource",
+     "name": "CM Sculpture 9",
+     "section": "Séance 9 : Minimalisme et postminimalisme",
+     "timemodified": 1796213021,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1048446"
+    },
+    "1048448": {
+     "files": [
+      {
+       "filename": "CM SCULPTURE 10 diapo.pdf",
+       "filesize": 1450525,
+       "timemodified": 1796213058
+      }
+     ],
+     "fingerprint": "61d98a1870d897537a77a1ea3745d2c0864fae2a",
+     "modname": "resource",
+     "name": "CM sculpture 10",
+     "section": "Séance 10 : Land art",
+     "timemodified": 1796213058,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1048448"
+    },
+    "1048449": {
+     "files": [
+      {
+       "filename": "CM SCULPTURE 11 diapo.pdf",
+       "filesize": 82235,
+       "timemodified": 1796213110
+      }
+     ],
+     "fingerprint": "3021fee2552d7d4c6c8013d3febaebbbef145236",
+     "modname": "resource",
+     "name": "exercice dissertation à réaliser",
+     "section": "Examen intermédiaire (plan détaillé de dissertation)",
+     "timemodified": 1796213110,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1048449"
+    },
     "936124": {
      "files": [],
      "fingerprint": "b26d34a07a29962deeb88e92f83eda094c00c864",
