@@ -495,6 +495,21 @@
      "timemodified": 0,
      "url": ""
     },
+    "1048233": {
+     "files": [
+      {
+       "filename": "SH30EM20 CM 12_compressed.pdf",
+       "filesize": 6010428,
+       "timemodified": 1796207121
+      }
+     ],
+     "fingerprint": "2038ac31aaa39cf958ba4e4e72a1877b10fa29ba",
+     "modname": "resource",
+     "name": "CM 12 PPT",
+     "section": "Supports de cours",
+     "timemodified": 1796207121,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1048233"
+    },
     "912920": {
      "files": [],
      "fingerprint": "1d473c2227eb4a2029573742aa6e46d89fdea5f4",
