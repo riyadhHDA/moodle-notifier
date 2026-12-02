@@ -486,15 +486,6 @@
      "timemodified": 1795607651,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1040332"
     },
-    "1047054": {
-     "files": [],
-     "fingerprint": "0ae4ab01329cda08960056a2c485186261180297",
-     "modname": "label",
-     "name": "CM du mercredi 2 décembre : EN LIGNE",
-     "section": "Cours en distanciel en cas de blocage",
-     "timemodified": 0,
-     "url": ""
-    },
     "1048233": {
      "files": [
       {
@@ -536,24 +527,6 @@
      "section": "Ressources vidéo",
      "timemodified": 0,
      "url": "https://moodle.unistra.fr/mod/url/view.php?id=979797"
-    },
-    "988998": {
-     "files": [],
-     "fingerprint": "192a5879016c46d1010eea8a91aacfa23b02a440",
-     "modname": "bigbluebuttonbn",
-     "name": "Classe virtuelle - L3 Gravure",
-     "section": "Cours en distanciel en cas de blocage",
-     "timemodified": 0,
-     "url": "https://moodle.unistra.fr/mod/bigbluebuttonbn/view.php?id=988998"
-    },
-    "988999": {
-     "files": [],
-     "fingerprint": "9a7f309adff5746f60ea73ff4522c70517456417",
-     "modname": "label",
-     "name": "En cas de blocage du Palais universitaire, rendez-...",
-     "section": "Cours en distanciel en cas de blocage",
-     "timemodified": 0,
-     "url": ""
     },
     "991940": {
      "files": [],
