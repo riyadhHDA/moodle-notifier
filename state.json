@@ -1821,6 +1821,21 @@
      "timemodified": 1795945338,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1044257"
     },
+    "1047916": {
+     "files": [
+      {
+       "filename": "Prendre en main les outils numériques, Unistra-IDIP, octobre 2026.pdf",
+       "filesize": 3703768,
+       "timemodified": 1796198917
+      }
+     ],
+     "fingerprint": "aec38204075fffc751243ecb90c363a085525856",
+     "modname": "resource",
+     "name": "\"Prendre en main les outils numériques\", livret Unistra-IDIP, nouveauté automne 2026",
+     "section": "📎  Ressources, méthodes, outils : pour les études, pour nos métiers",
+     "timemodified": 1796198917,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1047916"
+    },
     "348436": {
      "files": [],
      "fingerprint": "0eec459fb13af2f9530545343e6b99880f359049",
