@@ -798,6 +798,15 @@
      "timemodified": 1795706046,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1041917"
     },
+    "1049459": {
+     "files": [],
+     "fingerprint": "4c5064d091480c6f981c9151bf96665286c6a72a",
+     "modname": "bigbluebuttonbn",
+     "name": "Cours du 3/12",
+     "section": "Schongauer",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/bigbluebuttonbn/view.php?id=1049459"
+    },
     "932414": {
      "files": [],
      "fingerprint": "acb72cd63471544d5b98e0d5ab12f4d50a5c42ec",
