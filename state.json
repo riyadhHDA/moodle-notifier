@@ -816,6 +816,30 @@
      "timemodified": 0,
      "url": "https://moodle.unistra.fr/mod/url/view.php?id=1049462"
     },
+    "1049962": {
+     "files": [
+      {
+       "filename": "L3 2026 SCHONGAUER moodle_compressed.pdf",
+       "filesize": 8746235,
+       "timemodified": 1796310561
+      }
+     ],
+     "fingerprint": "54c354fca154d0fd93dcfed9bcb78ed83cda4450",
+     "modname": "resource",
+     "name": "Schongauer images du cours",
+     "section": "Schongauer",
+     "timemodified": 1796310561,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1049962"
+    },
+    "1049964": {
+     "files": [],
+     "fingerprint": "6f6f57fdb0e47377d3027f0b41e24c43c392aff1",
+     "modname": "url",
+     "name": "livre P. Beguerie, Schongauer",
+     "section": "Schongauer",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/url/view.php?id=1049964"
+    },
     "932414": {
      "files": [],
      "fingerprint": "acb72cd63471544d5b98e0d5ab12f4d50a5c42ec",
