@@ -1059,6 +1059,21 @@
      "timemodified": 0,
      "url": "https://moodle.unistra.fr/mod/choice/view.php?id=1046338"
     },
+    "1050963": {
+     "files": [
+      {
+       "filename": "CM6 (diaporama).pdf",
+       "filesize": 9124801,
+       "timemodified": 1796396542
+      }
+     ],
+     "fingerprint": "e80db350d81dfed4c0cba7a901fa027d4de1c50f",
+     "modname": "resource",
+     "name": "CM6 (diaporama)",
+     "section": "CM6 : Culte des saints, culte des morts",
+     "timemodified": 1796396542,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1050963"
+    },
     "933382": {
      "files": [],
      "fingerprint": "fcf5aa7fb0a11a3a5118f5149f16b253ec0e376a",
