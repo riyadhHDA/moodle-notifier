@@ -213,6 +213,21 @@
      "timemodified": 1796317521,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1050092"
     },
+    "1078591": {
+     "files": [
+      {
+       "filename": "IA-2027-chap8light.pdf",
+       "filesize": 2037850,
+       "timemodified": 1796919848
+      }
+     ],
+     "fingerprint": "b21ff4fc95513c495b53a67436db57fee70f72b1",
+     "modname": "resource",
+     "name": "Chapitre 8",
+     "section": "Chapitre 8 (10/12)",
+     "timemodified": 1796919848,
+     "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1078591"
+    },
     "593566": {
      "files": [],
      "fingerprint": "69ece3c7350b68603f9863e525ca2cbf5e71e89a",
