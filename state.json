@@ -1701,6 +1701,15 @@
      "timemodified": 1795250690,
      "url": "https://moodle.unistra.fr/mod/resource/view.php?id=1035321"
     },
+    "1086136": {
+     "files": [],
+     "fingerprint": "57c3f56907d43ba1eeacfd36a0107620a7a8a4be",
+     "modname": "assign",
+     "name": "Dossiers",
+     "section": "III. Dossier à rendre en janvier 2027",
+     "timemodified": 0,
+     "url": "https://moodle.unistra.fr/mod/assign/view.php?id=1086136"
+    },
     "965403": {
      "files": [],
      "fingerprint": "f458b0426cf37f638258a1082561eacf4b0cc829",
